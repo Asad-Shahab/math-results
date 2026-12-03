@@ -18,7 +18,7 @@ lake exe cache get
 lake build Solution Challenge Green17.Gaussian61MomentInterpretation Green17.Gaussian61Conclusion
 ```
 
-The fixed-density theorem does not settle Green #17(i), and the Gaussian theorem does not address the broader covariance question posed after Conjecture 6.1. The constants here are existential. The formalization is distributed under the repository's [Apache-2.0 license](../../LICENSE).
+The fixed-density theorem does not settle Green #17(i), and the Gaussian theorem does not address the broader covariance question posed after Conjecture 6.1. The constants here are existential. The formalization is distributed under the repository's [Apache-2.0 license](../LICENSE).
 
 ## Sources
 
