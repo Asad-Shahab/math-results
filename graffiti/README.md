@@ -9,6 +9,7 @@ These are conjectures from Ermelinda DeLaViña's [Written on the Wall II](https:
 | [#260](260/README.md) | 19 years, 9 months | Proved the original inequality. The project also includes the related #259 theorem. |
 | [#271](271/README.md) | 19 years, 9 months | Proved the pointwise and maximum-distance bounds. |
 | [#299](299/README.md) | 19 years, 9 months | Proved the total-domination bound using annihilation number and degree-two vertices. |
+| [#302: sharp factor 2](302/README.md) | Not applicable (follow-up) | Proves the optimal multiplier for the original inequality, building on an already public disproof at factor 1. |
 | [#305](305/README.md) | 19 years, 9 months | Proved the bound when the complement has an edge, as required to take the stated maximum; a separate theorem handles complete graphs. |
 | [#324](324/README.md) | 19 years, 9 months | Disproved the printed outer-overbar reading; proved the unbarred reading. Keep the two readings together. |
 | [#356](356/README.md) | 17 years, 9 months | Proved the all-tree statement and the stronger factor-two bound. |
