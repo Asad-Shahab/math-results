@@ -28,3 +28,9 @@ Mathematical results with written arguments, Lean proofs, and instructions to re
 | **[Graffiti.pc #315](graffiti/315/README.md)** | Formalizes the result that all minimal total dominating sets are minimum when the independence number equals the leaf count. Previously proved by Gebendorfer. | [Written proof](graffiti/315/PROOF.md) · [Lean](graffiti/315/Solution.lean) | 19 years |
 | **[Graffiti.pc #317](graffiti/317/README.md)** | Formalizes the induced-tree criterion for all minimal total dominating sets to be minimum. Previously proved by Gebendorfer. | [Written proof](graffiti/317/PROOF.md) · [Lean](graffiti/317/Solution.lean) | 19 years |
 | **[Stone’s conjecture, order five](stone-5x5/README.md)** | Formalizes the real $5\times5$ case, including zero diagonal entries. Not an all-orders proof. Biswas and Murthy announced the order-five result in 1997. | [Written argument](stone-5x5/order-five.md) · [Lean](stone-5x5/StoneOrderFive.lean) · [Replay](stone-5x5/kernel-status.md) | 16 years (to the order-five announcement) |
+
+## Partial results
+
+| **Result** | **What is proved** | **Project and proof** |
+| --- | --- | --- |
+| **[Erdős Problem 64: finite avoidance bound](erdos-64/README.md)** | A 12,224-vertex cubic graph avoids cycles of length 4, 8, 16, 32 and 64. It has a 128-cycle, so it does not disprove #64. | [Construction and replay](erdos-64/README.md) · [Lean](erdos-64/f6-12224/FinalMixedMathlib.lean) |
