@@ -2,8 +2,6 @@
 
 These are conjectures from Ermelinda DeLaViña's [Written on the Wall II](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html), not Erdős problems. The proof folders include the exact statement or interpretation, a written proof, Lean sources, and replay instructions. Specific priority claims are not made.
 
-Dates and sources: [full timeline](../../TIMELINE.md).
-
 | Conjecture | Approximate time from announcement to this proof/check | Result and qualification |
 | --- | --- | --- |
 | [#258](258/README.md) | 19 years, 9 months | Proved the total-domination, spanning-tree leaves and even-distance inequality. |
