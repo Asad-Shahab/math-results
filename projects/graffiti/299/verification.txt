@@ -1,0 +1,5 @@
+2dfd91ca0b58a246505f419d684d415a16b13cedb54ea4314fa38b21c45bbe0d  Solution.lean
+Lean (version 4.35.0-rc2, x86_64-unknown-linux-gnu, commit 11acb17ec6b07a8f9e9173e6845197929540936b, Release)
+'WOW299.triple_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WOW299.graffiti_pc_299_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WOW299.graffiti_pc_299' depends on axioms: [propext, Classical.choice, Quot.sound]
