@@ -19,6 +19,7 @@ Mathematical results with written arguments, Lean proofs, and instructions to re
 | **[Graffiti.pc #324](graffiti/324/README.md)** | Refutes the printed outer-overbar reading and proves the reading without the outer overbar. | [Written proof](graffiti/324/graffiti-324-both-readings.md) · [Disproof in Lean](graffiti/324/PrintedCounterexample.lean) · [Proof in Lean](graffiti/324/Unbarred.lean) | 20 years |
 | **[Graffiti.pc #356](graffiti/356/README.md)** | Proves the tree bound on total domination in terms of mean positive distance to the leaves, with a stronger factor of two. | [Written proof](graffiti/356/graffiti-356-proof.md) · [Lean](graffiti/356/Graffiti356.lean) | 18 years |
 | **[Graffiti.pc #367](graffiti/367/README.md)** | Proves the unique-degree-mode reading and refutes the reading that allows a tie. | [Written proof](graffiti/367/graffiti-367-proof.md) · [Lean](graffiti/367/Graffiti367.lean) | 18 years |
+| **[Graffiti.pc #436c](graffiti/436c/README.md)** | Proves the full 2-independence bound, including the first-step case with an independent dominator set not covered by the earlier bounds. | [Written proof](graffiti/436c/PROOF.md) · [Lean](graffiti/436c/Solution.lean) | 15 years (remaining case) |
 
 ## Formalizations of earlier results
 
