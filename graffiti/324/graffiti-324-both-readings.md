@@ -1,6 +1,6 @@
 # Graffiti.pc #324: the two readings have opposite answers
 
-Source: Ermelinda DeLaViña, [*Written on the Wall II*, Conjecture 324](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=190), announced March 4, 2007. The catalogue puts a bar both on the graph and over its edge neighborhood. The results below do not assume that the author intended either formula over the other.
+Source: Ermelinda DeLaViña, [*Written on the Wall II*, Conjecture 324](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/), announced March 4, 2007. The printed catalogue (p. 190) puts a bar both on the graph and over its edge neighborhood. Search for `324` in the linked live catalogue. The results below do not assume that the author intended either formula over the other.
 
 Work with a finite connected simple graph \(G\), with at least two vertices, and \(H=\overline G\). Use \(N_H(uv)=N_H(u)\cup N_H(v)\) for \(uv\in E(H)\), and let \(r\) be the Havel–Hakimi residue of \(G\). A total dominating set gives each vertex, including each selected vertex, a selected neighbor.
 

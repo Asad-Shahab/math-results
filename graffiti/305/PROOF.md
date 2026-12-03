@@ -4,7 +4,7 @@ Let $G$ be a finite connected simple graph of order $n>2$, and put $H=\overline 
 $$
 \gamma_t(G)\le \left\lceil\frac{2M}{3}\right\rceil .
 $$
-This is [Conjecture 305 in the original catalogue](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=179) on the domain where that maximum exists. For complete $G$, the catalogue expression has an empty maximum, and $\gamma_t(G)=2$. Equivalently, the all-graph extension with $M=0$ for an empty complement is $\gamma_t(G)\le\max(2,\lceil2M/3\rceil)$. Replacing the empty maximum by zero *without* that correction would make the assertion false.
+This is [Conjecture 305 in the original catalogue](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/) on the domain where that maximum exists. For complete $G$, the catalogue expression has an empty maximum, and $\gamma_t(G)=2$. Equivalently, the all-graph extension with $M=0$ for an empty complement is $\gamma_t(G)\le\max(2,\lceil2M/3\rceil)$. Replacing the empty maximum by zero *without* that correction would make the assertion false.
 
 **Proof.** Since a complement edge has both its endpoints in its neighborhood union, $2\le M\le n$. If $M=n$, the classical Cockayne–Dawes–Hedetniemi bound $\gamma_t(G)\le 2n/3$ gives the result. An elementary proof of that bound is given below, and the Lean proof includes it. Hence assume $t=n-M>0$. If $G$ has a universal vertex, it and any neighbor totally dominate, so the result holds.
 

@@ -1,6 +1,6 @@
 # Graffiti.pc proofs
 
-These are conjectures from Ermelinda DeLaViña's [Written on the Wall II](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html), not Erdős problems. The proof folders include the exact statement or interpretation, a written proof, Lean sources, and replay instructions. Specific priority claims are not made.
+These are conjectures from Ermelinda DeLaViña's [Written on the Wall II](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/), not Erdős problems. The proof folders include the exact statement or interpretation, a written proof, Lean sources, and replay instructions. Specific priority claims are not made.
 
 | Conjecture | Approximate time from announcement to this proof/check | Result and qualification |
 | --- | --- | --- |

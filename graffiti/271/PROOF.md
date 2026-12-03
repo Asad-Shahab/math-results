@@ -1,6 +1,6 @@
 # A proof of Graffiti.pc Conjecture 271
 
-[Original catalogue, Conjecture 271](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=157), announced February 23, 2007.
+[Original catalogue, Conjecture 271](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/), announced February 23, 2007.
 
 Let \(G\) be finite, simple, connected, and have at least two vertices. Let \(t=\gamma_t(G)\) be the total domination number, \(\Delta\) the maximum degree, and \(M\) the maximum-degree vertices. We show \(2d_G(a,b)\le t^2\) for every \(a,b\in M\). Taking the maximum gives the catalogue's ceiling-and-square-root form. If only one vertex has maximum degree, the maximum is taken to be zero.
 

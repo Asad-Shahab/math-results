@@ -1,6 +1,6 @@
 # Graffiti.pc Conjecture 367: strict and tied degree modes
 
-[Written on the Wall II](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html), #367 (February 18, 2009), asks whether a tree with more than two vertices satisfies
+[Written on the Wall II](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/), #367 (February 18, 2009), asks whether a tree with more than two vertices satisfies
 \[
  \gamma_t(T)\ge \tfrac43\,dd(T)
 \]

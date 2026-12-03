@@ -2,7 +2,7 @@
 
 This package proves the full original statement for every finite connected simple graph on more than two vertices: its total domination number is at most its annihilation number plus its number of degree-two vertices.
 
-- [Original catalogue, problem 299](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=175)
+- [Original catalogue, problem 299](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/)
 - `PROOF.md`: written proof, including the prior transversal theorem and its proof.
 - `Solution.lean`: self-contained Lean proof relative to the pinned Mathlib, including the transversal bound. The main declarations are `WOW299.graffiti_pc_299` and its constructive-inequality form `WOW299.graffiti_pc_299_witness`.
 - `verification.txt`: kernel-check output for the exact bundled source.

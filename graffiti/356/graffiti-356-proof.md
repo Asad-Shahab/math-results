@@ -30,4 +30,4 @@ If \(D=2r\), then \(2B=2r^2/(2r-1)\le r+1\); if \(D=2r+1\), then \(2B=r+1\). The
 
 Finally, the center of a finite tree consists of the midpoint vertices of a diameter path, and so contains at most two vertices. To see this directly, a vertex projecting to \(p_i\) at depth \(h\) has eccentricity at least \(h+\max(i,D-i)\). For a midpoint \(p_m\), \(m=\lfloor D/2\rfloor\), its distance to that vertex is \(|m-i|+h\le\lceil D/2\rceil\) by \(h\le\min(i,D-i)\). A center must therefore lie on \(P\) at a midpoint. This completes the conjecture.
 
-Source: [Written on the Wall II](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html), conjecture 356 and definition 109 in the associated data files. No priority claim is made.
+Source: [Written on the Wall II](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/), conjecture 356 and definition 109 in the associated data files. No priority claim is made.

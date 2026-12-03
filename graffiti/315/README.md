@@ -1,6 +1,6 @@
 # Graffiti.pc Conjecture 315
 
-Full [original statement](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html), in `WOW315.graffiti_pc_315`. Written proof: `PROOF.md`. Formal proof: `Solution.lean`. Verification output: `verification.txt`.
+Full [original statement](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/), in `WOW315.graffiti_pc_315`. Written proof: `PROOF.md`. Formal proof: `Solution.lean`. Verification output: `verification.txt`.
 
 To reproduce from this directory with Elan installed:
 ```sh

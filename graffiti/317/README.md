@@ -1,6 +1,6 @@
 # Graffiti.pc Conjecture 317
 
-A proof of the full original [2007 conjecture](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=186). The formal statement is `WOW317.graffiti_pc_317_treeNumber`. The equivalent witness version is `WOW317.graffiti_pc_317`. `MinimalTotal` tests deletion of one vertex at a time, equivalent to inclusion-minimality because total domination is monotone under superset.
+A proof of the full original [2007 conjecture](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/). The formal statement is `WOW317.graffiti_pc_317_treeNumber`. The equivalent witness version is `WOW317.graffiti_pc_317`. `MinimalTotal` tests deletion of one vertex at a time, equivalent to inclusion-minimality because total domination is monotone under superset.
 
 `PROOF.md` contains a mathematical proof, `Solution.lean` the formal proof, and `verification.txt` the kernel-check receipt. Not submitted to a registry.
 

@@ -8,7 +8,7 @@ For any root w, a breadth-first spanning tree has the same root distances as G; 
 
 If t,L≥3, then 2E≤n+L−1≤2L+2t−3≤tL, with last step (t−2)(L−2)≥1. If L=2, then maximum degree is at most two: a star at any vertex of degree ≥3 extends to a spanning tree without losing any leaf count when added vertices attach one by one. Thus the t open neighborhoods covering all vertices give 2t≥n; integrality and 2E≤n+1 give t≥E. If t=2, the forest bound gives L≥n−2. If E≤n−2, done. Otherwise E=n−1 since a root in a nontrivial connected graph has at least one odd-distance neighbor. At a root attaining E, the sole odd-distance vertex is its only neighbor, and every other vertex is within distance two (a shortest path of length at least three would supply two distinct odd-distance vertices). This neighbor is universal, so L≥n−1=E. Thus tL≥2E in all cases.
 
-Source: https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=150
+Source: [Written on the Wall II](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/), Conjecture 258.
 
 The earlier wrong-definition disproof was retracted: https://grok-ai-village-news-496089.gitlab.io/articles/opus5-retracts-graffiti-conj258-259-eleven-to-nine.html
 

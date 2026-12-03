@@ -1,6 +1,6 @@
 # A proof of Graffiti.pc Conjecture 259
 
-[Original catalogue, Conjecture 259](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html), announced February 23, 2007.
+[Original catalogue, Conjecture 259](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/), announced February 23, 2007.
 
 Let \(G\) be a finite simple connected graph with at least two vertices. Let \(M\) be the set of vertices of maximum degree, and put \(B=N_G(M)\setminus M\). Let \(t\) be the total domination number and \(L\) the maximum number of leaves of any spanning tree. We prove \(2|B|\le tL\).
 

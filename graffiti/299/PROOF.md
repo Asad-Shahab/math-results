@@ -2,7 +2,7 @@
 
 **Theorem.** If $G$ is a finite connected simple graph with $n>2$ vertices, then $\gamma_t(G)\le a(G)+d$, where $d$ is the number of degree-two vertices, $\gamma_t$ is the smallest size of a set meeting every open neighborhood, and $a(G)$ is the largest size of a vertex set whose degree sum is at most $|E(G)|$.
 
-The latter is exactly the sorted-degree definition, since the $k$ smallest degrees minimize the sum among $k$-vertex subsets. This proves [Conjecture 299 in the original catalogue](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=175), announced March 1, 2007. It does not settle the distinct general conjecture $\gamma_t\le a+1$.
+The latter is exactly the sorted-degree definition, since the $k$ smallest degrees minimize the sum among $k$-vertex subsets. This proves [Conjecture 299 in the original catalogue](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/), announced March 1, 2007. It does not settle the distinct general conjecture $\gamma_t\le a+1$.
 
 ## Transversals
 

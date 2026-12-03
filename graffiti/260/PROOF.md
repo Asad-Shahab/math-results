@@ -1,6 +1,6 @@
 # A proof of Graffiti.pc Conjecture 260
 
-[Original catalogue, Conjecture 260](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=151), announced February 23, 2007.
+[Original catalogue, Conjecture 260](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/), announced February 23, 2007.
 
 Let \(G\) be finite, connected, simple, and of order \(n\ge2\). Write \(M\) for its peripheral vertices, namely the vertices of maximum eccentricity or, equivalently, the endpoints of pairs realizing the diameter. Write \(B=N_G(M)\setminus M\), \(m=|M|\), \(b=|B|\), \(t=\gamma_t(G)\) for the total domination number, and \(L\) for the maximum spanning-tree leaf count. We show \(2b\le tL\).
 

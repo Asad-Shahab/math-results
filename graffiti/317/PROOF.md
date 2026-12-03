@@ -2,7 +2,7 @@
 
 **Theorem.** Let $G$ be a finite connected simple graph with more than one vertex. If its largest induced tree has at least $|E(\overline G)|$ vertices, then every inclusion-minimal total dominating set has minimum possible cardinality.
 
-This is [Graffiti.pc Conjecture 317](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=186), announced March 4, 2007. The complement in the hypothesis is essential.
+This is [Graffiti.pc Conjecture 317](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/), announced March 4, 2007. The complement in the hypothesis is essential.
 
 **Proof.** Write $M=|E(\overline G)|$, and let $U$ induce a tree on $t\ge M$ vertices. The missing edges inside $U$ number $\binom t2-(t-1)=(t-1)(t-2)/2$. For $t\ge5$ this exceeds $t$, so $M\le t\le4$.
 

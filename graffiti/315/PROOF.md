@@ -1,6 +1,6 @@
 # Graffiti.pc #315: pendant independence and well total domination
 
-**Theorem.** If $G$ is a finite connected simple graph with more than one vertex and its independence number equals the number of leaves, then every minimal total dominating set is minimum. This is [Graffiti.pc Conjecture 315](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html), announced March 4, 2007.
+**Theorem.** If $G$ is a finite connected simple graph with more than one vertex and its independence number equals the number of leaves, then every minimal total dominating set is minimum. This is [Graffiti.pc Conjecture 315](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/), announced March 4, 2007.
 
 **Proof.** The two-vertex graph is immediate. For at least three vertices, no two leaves are adjacent: if two leaves were adjacent they would constitute an entire component. Thus the leaves form an independent set. If a nonleaf were adjacent to no leaf, adding it to all the leaves would give a larger independent set, a contradiction. Therefore every nonleaf has a leaf neighbor and is forced into every total dominating set.
 
