@@ -14,6 +14,7 @@ These are conjectures from Ermelinda DeLaViña's [Written on the Wall II](https:
 | [#324](324/README.md) | 19 years, 9 months | Disproved the printed outer-overbar reading; proved the unbarred reading. Keep the two readings together. |
 | [#356](356/README.md) | 17 years, 9 months | Proved the all-tree statement and the stronger factor-two bound. |
 | [#367](367/README.md) | 17 years, 9 months | Proved the unique-mode reading; disproved the tied-mode reading, with a 12-vertex counterexample. |
+| [#384b](384b/README.md) | 16 years, 11 months | Proved the full 2-domination bound from distinct local triangle counts. Computer-assisted and Lean-verified. |
 | [#436c](436c/README.md) | 15 years (remaining case) | Proved the full 2-independence bound, with credit to DeLaViña and Pepper for the cases covered by their 2012 bounds. |
 
 ## Previously solved, kept for reference
