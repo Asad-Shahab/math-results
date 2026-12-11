@@ -1,8 +1,0 @@
-d3644df66ecf5c112d7850ac01a96a7c1923ef9fe815b7e005cb30d1b450f69b  Solution.lean
-Lean (version 4.35.0-rc2, x86_64-unknown-linux-gnu, commit 11acb17ec6b07a8f9e9173e6845197929540936b, Release)
-'WOW317.graffiti_pc_317_treeNumber' depends on axioms: [propext, Classical.choice, Quot.sound]
-'WOW317.graffiti_pc_317' depends on axioms: [propext, Classical.choice, Quot.sound]
-'WOW317.tree_four_excludes_match' depends on axioms: [propext, Classical.choice, Quot.sound]
-'WOW317.induced_tree_small' depends on axioms: [propext, Classical.choice, Quot.sound]
-'WOW317.three_needs_two_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
-'WOW317.private_edge_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

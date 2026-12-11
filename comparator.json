@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Green17.green_17.parts.ii"
+  ],
+  "definition_names": [
+    "Green17.F3",
+    "Green17.IsRestrictedAP",
+    "Green17.numRestrictedAPs"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
