@@ -24,11 +24,15 @@ open scoped BigOperators
 
 variable {V : Type*} [Fintype V] [DecidableEq V]
 
+/-- Finset representation using one fixed classical membership decision procedure. -/
+noncomputable def setFinset (S : Set V) : Finset V :=
+  open scoped Classical in S.toFinset
+
 /-- Minimum graph distance to a finite set, with zero for the empty set. -/
 noncomputable def distToSet (G : SimpleGraph V) (v : V) (S : Set V) : ℕ :=
   open scoped Classical in
-  if h : S.toFinset.Nonempty then
-    (S.toFinset.image (fun s => G.dist v s)).min' (Finset.Nonempty.image h _)
+  if h : (setFinset S).Nonempty then
+    ((setFinset S).image (fun s => G.dist v s)).min' (Finset.Nonempty.image h _)
   else 0
 
 /-- The minimum size of a set that supplies a neighbor for every vertex. -/
@@ -45,12 +49,14 @@ theorem conjecture356 (T : SimpleGraph V) [DecidableRel T.Adj] (hT : T.IsTree)
   dsimp only
   let L : Set V := {v | T.degree v = 1}
   let k := Graffiti356.exists_leaf hT hn
-  have hL : L.toFinset = Graffiti356.leaves T := by
+  have hL : setFinset L = Graffiti356.leaves T := by
     ext v
-    simp [L, Graffiti356.leaves]
+    simp [setFinset, L, Graffiti356.leaves]
   have hnear (v : V) :
       distToSet T v L = Graffiti356.leafDistance T k v := by
-    have hne : L.toFinset.Nonempty := hL ▸ k
+    have hne : (setFinset L).Nonempty := by
+      rw [hL]
+      exact k
     unfold distToSet
     split
     next h =>
@@ -58,11 +64,13 @@ theorem conjecture356 (T : SimpleGraph V) [DecidableRel T.Adj] (hT : T.IsTree)
       · unfold Graffiti356.leafDistance
         apply Finset.le_inf'
         intro l hl
-        exact Finset.min'_le _ _ (Finset.mem_image.mpr ⟨l, hL.symm ▸ hl, rfl⟩)
+        have hl' : l ∈ setFinset L := by rwa [hL]
+        exact Finset.min'_le _ _ (Finset.mem_image.mpr ⟨l, hl', rfl⟩)
       · obtain ⟨l, hl, he⟩ := Finset.mem_image.mp
           (Finset.min'_mem _ (Finset.Nonempty.image h _))
         rw [← he]
-        exact Finset.inf'_le _ (hL ▸ hl)
+        have hl' : l ∈ Graffiti356.leaves T := by rwa [← hL]
+        exact Finset.inf'_le _ hl'
     next h => exact (h hne).elim
   have hP : Finset.univ.filter (fun v => 0 < distToSet T v L) = Graffiti356.inside T := by
     ext v

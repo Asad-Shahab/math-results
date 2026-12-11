@@ -22,11 +22,15 @@ open scoped BigOperators
 
 variable {V : Type*} [Fintype V] [DecidableEq V]
 
+/-- Finset representation using one fixed classical membership decision procedure. -/
+noncomputable def setFinset (S : Set V) : Finset V :=
+  open scoped Classical in S.toFinset
+
 /-- Minimum graph distance to a finite set, with zero for the empty set. -/
 noncomputable def distToSet (G : SimpleGraph V) (v : V) (S : Set V) : ℕ :=
   open scoped Classical in
-  if h : S.toFinset.Nonempty then
-    (S.toFinset.image (fun s => G.dist v s)).min' (Finset.Nonempty.image h _)
+  if h : (setFinset S).Nonempty then
+    ((setFinset S).image (fun s => G.dist v s)).min' (Finset.Nonempty.image h _)
   else 0
 
 /-- The minimum size of a set that supplies a neighbor for every vertex. -/
