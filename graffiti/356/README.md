@@ -28,4 +28,8 @@ Pinned toolchain: Lean 4.35.0-rc2, mathlib commit
 - The terminal commands report axiom dependencies. No numerical certification
   is substituted for the all-tree statement.
 
-No claim of priority or registry submission.
+## Palomar verification package
+
+The [standalone package](palomar/README.md) includes the [exact real-valued statement](palomar/Challenge.lean), [Lean proof](palomar/Solution.lean), and [Comparator configuration](palomar/comparator.json). The [pinned submission snapshot](https://github.com/Asad-Shahab/math-results/tree/464020a68e2db4a43fe3db094407096a888e7e17) passed [the full Palomar preflight](https://github.com/Asad-Shahab/math-results/actions/runs/48880638994). This is not a registry entry. Use the pinned snapshot for Palomar submission.
+
+No claim of priority.
