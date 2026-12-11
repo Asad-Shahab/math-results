@@ -1,5 +1,0 @@
-'WOW258.exists_tree_even_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
-'WOW258.exists_tree_retaining_domination' depends on axioms: [propext, Classical.choice, Quot.sound]
-'WOW258.tree_domination_leaf_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
-'WOW258.conjecture258' depends on axioms: [propext, Classical.choice, Quot.sound]
-'WOW258.graffiti_pc_258' depends on axioms: [propext, Classical.choice, Quot.sound]

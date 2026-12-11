@@ -1,9 +1,0 @@
-✔ [1291/1295] Built Graffiti356.Sums (1.5s)
-✔ [1292/1295] Built Graffiti356.Graph (2.0s)
-ℹ [1293/1295] Built Graffiti356.Finish (1.6s)
-info: Graffiti356/Finish.lean:256:0: 'Graffiti356.conjecture356' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Graffiti356/Finish.lean:257:0: 'Graffiti356.twice_mean_nearest_leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
-✔ [1294/1295] Built Graffiti356 (1.0s)
-Build completed successfully (1295 jobs).
-'Graffiti356.conjecture356' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Graffiti356.twice_mean_nearest_leaf' depends on axioms: [propext, Classical.choice, Quot.sound]

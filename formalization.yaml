@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Graffiti.pc 356: total domination and mean distance to leaves"
+  description: >-
+    For a finite tree of order at least three, the total domination number
+    bounds the product of the center size and the mean positive distance
+    to the leaf set.
+  authors: ["Asad Shahab"]
+  license: "Apache-2.0"
+  responsible_maintainers: ["Asad Shahab"]
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C05", "05C12", "05C69"]
+sources:
+  - title: "Written on the Wall II, Conjectures of Graffiti.pc, No. 356"
+    authors: ["Ermelinda DeLaViña"]
+    id: "https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html"
+    type: "problem catalog"
+    relationship: "background"
+  - title: "Graffiti.pc Conjecture 356: written proof and Lean development"
+    authors: ["Asad Shahab"]
+    id: "https://github.com/Asad-Shahab/math-results/tree/0182dd24d64ba9b96297bfc5d2949c4e4ceb4d01/graffiti/356"
+    type: "software"
+    relationship: "formalizes"
+    note: "The substantive proof is included here. It also proves a stronger bound."
+status:
+  scope: >-
+    The compared theorem is the original conjecture, over finite connected
+    acyclic simple graphs with more than two vertices. The stronger inequality
+    used in its proof is not a separate registry claim. No priority claim.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+automation:
+  methods:
+    - method: "agent"
+      framework: "ChatGPT and Lean"
+  notes: "AI-assisted research, Lean development and preparation. No independent human review claimed."

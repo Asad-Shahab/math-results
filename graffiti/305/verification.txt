@@ -1,7 +1,0 @@
-d55ea7f47a3219a32443cad78d26b0d325acfec1ebdd0ff2ea0baa6ab44524bc  Solution.lean
-Lean (version 4.35.0-rc2, x86_64-unknown-linux-gnu, commit 11acb17ec6b07a8f9e9173e6845197929540936b, Release)
-'WOW305.graffiti_pc_305_number' depends on axioms: [propext, Classical.choice, Quot.sound]
-'WOW305.graffiti_pc_305' depends on axioms: [propext, Classical.choice, Quot.sound]
-'WOW305.graffiti_pc_305_all_graphs' depends on axioms: [propext, Classical.choice, Quot.sound]
-'WOW305.graffiti_pc_305_of_max' depends on axioms: [propext, Classical.choice, Quot.sound]
-'WOW305.total_domination_two_thirds' depends on axioms: [propext, Classical.choice, Quot.sound]
