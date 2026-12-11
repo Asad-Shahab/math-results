@@ -37,3 +37,6 @@ automation:
     - method: "agent"
       framework: "ChatGPT and Lean"
   notes: "AI-assisted research, Lean development and preparation. No independent human review claimed."
+review:
+  status: "self-assessed"
+  notes: "The original public proof was kernel checked. No independent human peer review is claimed."
