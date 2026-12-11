@@ -9,6 +9,10 @@ As a consequence, the same set has a positive simultaneous hitting probability i
 - [Green statement and proof](Solution.lean) and [independently stated Challenge](Challenge.lean)
 - [Gaussian conclusion](Green17/Gaussian61Conclusion.lean) and [actual covariance and pseudo-covariance calculation](Green17/Gaussian61MomentInterpretation.lean)
 
+## Green #17(ii) Palomar package
+
+The [standalone package](palomar-green-17-ii/README.md) contains the exact Green statement, proof, and Comparator configuration. Use the [pinned root-layout snapshot](https://github.com/Asad-Shahab/math-results/tree/6c50b9b112f7836a7ce1d2883a181dec80e10609) for the form; that exact commit passed the [full preflight](https://github.com/Asad-Shahab/math-results/actions/runs/48894020008). This is not a registry entry and does not include the Gaussian result.
+
 ## Build
 
 From this project directory, use elan and the pinned Lean/Mathlib release candidate:

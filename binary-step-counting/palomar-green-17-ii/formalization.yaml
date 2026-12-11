@@ -1,0 +1,41 @@
+version: "v0.4"
+project:
+  name: "Ben Green Problem 17(ii): binary-step progression counts"
+  description: >-
+    For every fixed positive density, sufficiently high-dimensional subsets of finite ternary vector spaces contain a positive proportion of the ordered three-term progressions with nonzero binary step.
+  authors: ["Asad Shahab"]
+  license: "Apache-2.0"
+  responsible_maintainers: ["Asad Shahab"]
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05D10", "11B25"]
+sources:
+  - title: "100 open problems, Problem 17"
+    authors: ["Ben Green"]
+    id: "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.17"
+    type: "problem catalog"
+    relationship: "background"
+  - title: "Formal Conjectures: Ben Green's Open Problem 17"
+    id: "https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/GreensOpenProblems/17.lean"
+    type: "software"
+    relationship: "background"
+    note: "The Challenge adapts the source statement and retains its copyright notice."
+  - title: "Binary-step progression counts"
+    authors: ["Asad Shahab"]
+    id: "https://github.com/Asad-Shahab/math-results/tree/e3629494a4b8250311ef0eaa202b9473665f8839/binary-step-counting"
+    type: "software"
+    relationship: "formalizes"
+    note: "This snapshot contains the substantive public proof, not just a wrapper."
+status:
+  scope: "Part (ii) only. Ordered pairs with nonzero binary step; a lower bound for all sufficiently large dimensions at fixed positive density. No claim for Part (i)."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+automation:
+  methods:
+    - method: "agent"
+      framework: "ChatGPT and Lean"
+  notes: "AI assistance was substantive in proof development, formalization, documentation, and checking."
+review:
+  status: "self-assessed"
+  notes: "An independent Codex rebuild and statement audit is documented in the public source. No human peer review is claimed."
