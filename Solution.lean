@@ -66,8 +66,12 @@ theorem conjecture356 (T : SimpleGraph V) [DecidableRel T.Adj] (hT : T.IsTree)
         intro l hl
         have hl' : l ∈ setFinset L := by rwa [hL]
         exact Finset.min'_le _ _ (Finset.mem_image.mpr ⟨l, hl', rfl⟩)
-      · obtain ⟨l, hl, he⟩ := Finset.mem_image.mp
-          (Finset.min'_mem _ (Finset.Nonempty.image h _))
+      · let F := (setFinset L).image (fun l : V => T.dist v l)
+        have hF : F.Nonempty := Finset.Nonempty.image h _
+        have hm : F.min' hF ∈ F := Finset.min'_mem F hF
+        change F.min' hF ∈ (setFinset L).image (fun l : V => T.dist v l) at hm
+        obtain ⟨l, hl, he⟩ := Finset.mem_image.mp hm
+        change Graffiti356.leafDistance T k v ≤ F.min' hF
         rw [← he]
         have hl' : l ∈ Graffiti356.leaves T := by rwa [← hL]
         exact Finset.inf'_le _ hl'
