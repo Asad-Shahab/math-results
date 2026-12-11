@@ -52,16 +52,18 @@ theorem conjecture356 (T : SimpleGraph V) [DecidableRel T.Adj] (hT : T.IsTree)
       distToSet T v L = Graffiti356.leafDistance T k v := by
     have hne : L.toFinset.Nonempty := hL ▸ k
     unfold distToSet
-    rw [dif_pos hne]
-    apply le_antisymm
-    · unfold Graffiti356.leafDistance
-      apply Finset.le_inf'
-      intro l hl
-      exact Finset.min'_le _ _ (Finset.mem_image.mpr ⟨l, hL.symm ▸ hl, rfl⟩)
-    · obtain ⟨l, hl, he⟩ := Finset.mem_image.mp
-        (Finset.min'_mem _ (Finset.Nonempty.image hne _))
-      rw [← he]
-      exact Finset.inf'_le _ (hL ▸ hl)
+    split
+    next h =>
+      apply le_antisymm
+      · unfold Graffiti356.leafDistance
+        apply Finset.le_inf'
+        intro l hl
+        exact Finset.min'_le _ _ (Finset.mem_image.mpr ⟨l, hL.symm ▸ hl, rfl⟩)
+      · obtain ⟨l, hl, he⟩ := Finset.mem_image.mp
+          (Finset.min'_mem _ (Finset.Nonempty.image h _))
+        rw [← he]
+        exact Finset.inf'_le _ (hL ▸ hl)
+    next h => exact (h hne).elim
   have hP : Finset.univ.filter (fun v => 0 < distToSet T v L) = Graffiti356.inside T := by
     ext v
     simp [Graffiti356.inside, hnear, Graffiti356.leafDistance_pos_iff hT k]
@@ -74,10 +76,11 @@ theorem conjecture356 (T : SimpleGraph V) [DecidableRel T.Adj] (hT : T.IsTree)
     exact ⟨D, (Finset.mem_filter.mp hD).2⟩
   have hmin : ∃ D : Finset V, Graffiti356.TotallyDominates T D ∧
       D.card = totalDominationNumber T := by
-    unfold totalDominationNumber
-    apply Nat.sInf_mem
-    obtain ⟨D, hD⟩ := hDexists
-    exact ⟨D.card, D, hD, rfl⟩
+    let A : Set ℕ := {n | ∃ D : Finset V, (∀ v, ∃ w ∈ D, T.Adj v w) ∧ D.card = n}
+    have hA : A.Nonempty := by
+      obtain ⟨D, hD⟩ := hDexists
+      exact ⟨D.card, D, hD, rfl⟩
+    exact (Nat.sInf_mem hA : sInf A ∈ A)
   obtain ⟨D, hD, hcard⟩ := hmin
   obtain ⟨hbound, hC, hI⟩ := Graffiti356.twice_mean_nearest_leaf hT hn k D hD
   change (T.center.ncard : ℝ) *
